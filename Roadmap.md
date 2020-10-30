@@ -5,7 +5,12 @@ Goals
 1.0
 ---
 * Expand the models
+    * Models should be flexible enough to be compatible with other standards while still maintaining the program's identity.
+    * Add metadata primarily for editor notes
+    * Switch to django-cities
 * Clean up the UI
+    * Develop a reusable set of UI elements to be applied across the project
+    * Rearrange forms to be more intuitive
 * Add a Rest API
 * Update GEDCOM parsing to work with new models
 
@@ -24,3 +29,4 @@ Goals
 * Add support for profile icons
 * Add profile pages
 * Add Graph storage and export
+* Add support for viewing on mobile devices
