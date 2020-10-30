@@ -2,7 +2,7 @@
 
 Goals
 =====
-1.0
+1.0 - Primary Release
 ---
 * Expand the models
     * Models should be flexible enough to be compatible with other standards while still maintaining the program's identity.
@@ -11,22 +11,31 @@ Goals
 * Clean up the UI
     * Develop a reusable set of UI elements to be applied across the project
     * Rearrange forms to be more intuitive
-* Add a Rest API
 * Update GEDCOM parsing to work with new models
 
-1.1
+1.1 - Quality of Life upgrade
 ---
 * Add search functionality
 * Add tree combination
 * Add tree sharing
 * Add dark mode
-* Improve graph
 
-1.2
+Profile and Files update
 ---
-* Explore options in terms of supporting third-party APIs
 * Add support for files
 * Add support for profile icons
 * Add profile pages
+
+Graph Update
+---
+* Improve graph
 * Add Graph storage and export
+
+Other features that should be forthcoming
+---
+* Add a Rest API
+* Explore options in terms of supporting third-party APIs
 * Add support for viewing on mobile devices
+* Add support for custom servers
+* Add support for importing data from outside services
+
